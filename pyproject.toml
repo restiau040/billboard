@@ -1,0 +1,16 @@
+[project]
+name = "billboard"
+version = "0.1.0"
+description = "Digital billboard that displays images from Google Drive"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-api-python-client>=2.0.0",
+    "google-auth>=2.0.0",
+    "google-auth-oauthlib>=1.0.0",
+    "pillow>=10.0.0",
+    "requests>=2.31.0",
+    "pygame>=2.5.0",
+    "msal>=1.33.0",
+    "python-dotenv>=1.1.1",
+]
